@@ -106,7 +106,6 @@ export const PetProvider = ({ children }) => {
 
   // 10. Navigation & Global Modals UI State
   const [activeTab, setActiveTab] = useState('dashboard');
-  const [searchQuery, setSearchQuery] = useState('');
   const [toast, setToast] = useState(null);
   const [isCommandPaletteOpen, setIsCommandPaletteOpen] = useState(false);
   const [isEditPetModalOpen, setIsEditPetModalOpen] = useState(false);
@@ -535,8 +534,6 @@ export const PetProvider = ({ children }) => {
         logGroomingDone,
         activeTab,
         setActiveTab,
-        searchQuery,
-        setSearchQuery,
         toast,
         showToast,
         resetToDefaults,

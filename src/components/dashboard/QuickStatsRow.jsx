@@ -1,5 +1,6 @@
 import React from 'react';
 import { usePetContext } from '../../context/PetContext';
+import { toxicFoodDatabase } from '../../data/mockPetData';
 import {
   Syringe,
   CalendarCheck,
@@ -197,7 +198,7 @@ export const QuickStatsRow = () => {
             </p>
             <div className="mt-2.5">
               <span className="inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-sand-100 text-sand-700 border border-sand-200">
-                30+ Food Safety Database
+                {toxicFoodDatabase.length} Curated Food Safety Profiles
               </span>
             </div>
           </div>
