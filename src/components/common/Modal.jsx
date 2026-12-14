@@ -29,7 +29,7 @@ export const Modal = ({ isOpen, onClose, title, subtitle, children, maxWidth = '
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity"
+            className="fixed inset-0 bg-sand-900/60 backdrop-blur-xs transition-opacity"
           />
 
           {/* Modal Dialog */}
@@ -38,17 +38,18 @@ export const Modal = ({ isOpen, onClose, title, subtitle, children, maxWidth = '
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 15 }}
             transition={{ type: 'spring', damping: 25, stiffness: 350 }}
-            className={`relative w-full ${maxWidth} bg-white rounded-2xl shadow-2xl border border-slate-100 overflow-hidden z-10 max-h-[90vh] flex flex-col`}
+            className={`relative w-full ${maxWidth} bg-white rounded-3xl shadow-warm-xl border border-sand-200 overflow-hidden z-10 max-h-[90vh] flex flex-col`}
           >
             {/* Header */}
-            <div className="flex items-start justify-between p-6 border-b border-slate-100 bg-slate-50/50">
+            <div className="flex items-start justify-between p-6 border-b border-sand-100 bg-sand-50/70">
               <div>
-                <h3 className="text-xl font-bold text-slate-900 tracking-tight">{title}</h3>
-                {subtitle && <p className="text-xs text-slate-500 mt-0.5">{subtitle}</p>}
+                <h3 className="text-xl font-bold text-sand-900 tracking-tight">{title}</h3>
+                {subtitle && <p className="text-xs text-sand-500 mt-0.5">{subtitle}</p>}
               </div>
               <button
                 onClick={onClose}
-                className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-xl transition-all cursor-pointer"
+                aria-label="Close modal"
+                className="p-1.5 text-sand-400 hover:text-sand-800 hover:bg-sand-200/60 rounded-xl transition-all cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>

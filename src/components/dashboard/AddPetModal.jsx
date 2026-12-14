@@ -74,7 +74,7 @@ export const AddPetModal = ({ isOpen, onClose }) => {
         {/* Name and Species */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">
+            <label className="block text-xs font-bold text-sand-700 mb-1">
               Pet Name <span className="text-rose-500">*</span>
             </label>
             <input
@@ -83,12 +83,12 @@ export const AddPetModal = ({ isOpen, onClose }) => {
               placeholder="e.g. Bella, Simba, Charlie"
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Species</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Species</label>
             <select
               value={formData.species}
               onChange={(e) => {
@@ -99,7 +99,7 @@ export const AddPetModal = ({ isOpen, onClose }) => {
                   photo: formData.photo || photoPresets[sp] || '',
                 });
               }}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 bg-white"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20 bg-white"
             >
               <option value="Dog">Dog 🐕</option>
               <option value="Cat">Cat 🐈</option>
@@ -113,22 +113,22 @@ export const AddPetModal = ({ isOpen, onClose }) => {
         {/* Breed and Gender */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Breed / Mix</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Breed / Mix</label>
             <input
               type="text"
               placeholder="e.g. Golden Retriever, Siberian"
               value={formData.breed}
               onChange={(e) => setFormData({ ...formData, breed: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Gender</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Gender</label>
             <select
               value={formData.gender}
               onChange={(e) => setFormData({ ...formData, gender: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20 bg-white"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20 bg-white"
             >
               <option value="Male (Neutered)">Male (Neutered)</option>
               <option value="Male">Male (Intact)</option>
@@ -141,24 +141,24 @@ export const AddPetModal = ({ isOpen, onClose }) => {
         {/* Age and Weight */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Age String</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Age String</label>
             <input
               type="text"
               placeholder="e.g. 2 years 4 mos"
               value={formData.age}
               onChange={(e) => setFormData({ ...formData, age: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Weight (kg)</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Weight (kg)</label>
             <input
               type="number"
               step="0.1"
               value={formData.weight}
               onChange={(e) => setFormData({ ...formData, weight: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
         </div>
@@ -166,63 +166,63 @@ export const AddPetModal = ({ isOpen, onClose }) => {
         {/* Photo URL & Microchip */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Photo Image URL</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Photo Image URL</label>
             <input
               type="url"
               placeholder="https://... (or leave empty for default)"
               value={formData.photo}
               onChange={(e) => setFormData({ ...formData, photo: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
 
           <div>
-            <label className="block text-xs font-bold text-slate-700 mb-1">Microchip Number (Optional)</label>
+            <label className="block text-xs font-bold text-sand-700 mb-1">Microchip Number (Optional)</label>
             <input
               type="text"
               placeholder="Auto-generated if empty"
               value={formData.microchipId}
               onChange={(e) => setFormData({ ...formData, microchipId: e.target.value })}
-              className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+              className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
             />
           </div>
         </div>
 
         {/* Allergies and Diet */}
         <div>
-          <label className="block text-xs font-bold text-slate-700 mb-1">Known Allergies (comma separated)</label>
+          <label className="block text-xs font-bold text-sand-700 mb-1">Known Allergies (comma separated)</label>
           <input
             type="text"
             placeholder="e.g. Chicken protein, Wheat, Bee venom"
             value={formData.allergies}
             onChange={(e) => setFormData({ ...formData, allergies: e.target.value })}
-            className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+            className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
           />
         </div>
 
         <div>
-          <label className="block text-xs font-bold text-slate-700 mb-1">Dietary Routine / Brand</label>
+          <label className="block text-xs font-bold text-sand-700 mb-1">Dietary Routine / Brand</label>
           <input
             type="text"
             placeholder="e.g. Royal Canin Medium Adult, twice daily with fresh water"
             value={formData.diet}
             onChange={(e) => setFormData({ ...formData, diet: e.target.value })}
-            className="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:border-emerald-500 focus:outline-hidden focus:ring-2 focus:ring-emerald-500/20"
+            className="w-full px-3.5 py-2.5 rounded-xl border border-sand-200 text-sm focus:border-forest-600 focus:outline-hidden focus:ring-2 focus:ring-forest-600/20"
           />
         </div>
 
         {/* Action Buttons */}
-        <div className="pt-4 border-t border-slate-100 flex items-center justify-end gap-3">
+        <div className="pt-4 border-t border-sand-100 flex items-center justify-end gap-3">
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 text-xs font-bold text-slate-600 hover:bg-slate-100 rounded-xl transition-colors cursor-pointer"
+            className="px-4 py-2 text-xs font-bold text-sand-600 hover:bg-sand-100 rounded-xl transition-colors cursor-pointer"
           >
             Cancel
           </button>
           <button
             type="submit"
-            className="px-5 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
+            className="px-5 py-2.5 bg-forest-600 hover:bg-forest-700 text-white text-xs font-bold rounded-xl shadow-xs transition-colors cursor-pointer"
           >
             Register Patient
           </button>

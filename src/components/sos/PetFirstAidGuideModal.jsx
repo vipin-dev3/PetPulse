@@ -23,10 +23,10 @@ export const PetFirstAidGuideModal = ({ isOpen, onClose }) => {
 
         <div className="space-y-4">
           {emergencyFirstAidGuide.map((guide, idx) => (
-            <div key={idx} className="p-5 rounded-2xl border border-slate-200 bg-slate-50/60">
+            <div key={idx} className="p-5 rounded-2xl border border-sand-200 bg-sand-50/60">
               <div className="flex items-center justify-between mb-2">
-                <h4 className="text-sm font-bold text-slate-900 flex items-center gap-2">
-                  <ShieldAlert className="w-4 h-4 text-emerald-600" />
+                <h4 className="text-sm font-bold text-sand-900 flex items-center gap-2">
+                  <ShieldAlert className="w-4 h-4 text-forest-600" />
                   <span>{guide.title}</span>
                 </h4>
                 <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-800">
@@ -36,10 +36,10 @@ export const PetFirstAidGuideModal = ({ isOpen, onClose }) => {
 
               <p className="text-xs font-bold text-rose-700 mb-3">{guide.alert}</p>
 
-              <ul className="space-y-2 text-xs text-slate-700">
+              <ul className="space-y-2 text-xs text-sand-700">
                 {guide.items.map((item, itemIdx) => (
                   <li key={itemIdx} className="flex items-start gap-2">
-                    <span className="w-4 h-4 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">
+                    <span className="w-4 h-4 rounded-full bg-forest-100 text-forest-800 flex items-center justify-center shrink-0 mt-0.5 font-bold text-[10px]">
                       {itemIdx + 1}
                     </span>
                     <span className="leading-relaxed">{item}</span>
@@ -50,10 +50,10 @@ export const PetFirstAidGuideModal = ({ isOpen, onClose }) => {
           ))}
         </div>
 
-        <div className="pt-4 border-t border-slate-100 flex justify-end">
+        <div className="pt-4 border-t border-sand-100 flex justify-end">
           <button
             onClick={onClose}
-            className="px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-xl transition-colors cursor-pointer"
+            className="px-5 py-2.5 bg-sand-900 hover:bg-sand-800 text-white text-xs font-bold rounded-xl transition-colors cursor-pointer"
           >
             Close Guide
           </button>
