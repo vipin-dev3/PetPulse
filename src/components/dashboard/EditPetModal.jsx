@@ -1,7 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { usePetContext } from '../../context/PetContext';
 import { Modal } from '../common/Modal';
-import { Heart, Scale, Calendar, Tag, Shield, Sparkles, AlertCircle } from 'lucide-react';
 
 export const EditPetModal = () => {
   const { isEditPetModalOpen, setIsEditPetModalOpen, activePet, updatePet, deletePet } = usePetContext();

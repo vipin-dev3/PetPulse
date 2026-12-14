@@ -1,7 +1,6 @@
 import React from 'react';
 import { usePetContext } from '../../context/PetContext';
 import { Calendar, Plus, Clock, MapPin, XCircle, ArrowUpRight } from 'lucide-react';
-import { Badge } from '../common/Badge';
 
 export const UpcomingSummary = () => {
   const { petAppointments, cancelAppointment, setActiveTab, activePet } = usePetContext();

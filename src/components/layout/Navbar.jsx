@@ -7,7 +7,6 @@ import {
   ChevronDown,
   AlertTriangle,
   RotateCcw,
-  Sparkles,
   CreditCard,
   Edit3
 } from 'lucide-react';

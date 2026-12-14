@@ -6,7 +6,6 @@ import {
   AlertCircle,
   Clock,
   Plus,
-  Filter,
   Check
 } from 'lucide-react';
 import { Badge } from '../common/Badge';

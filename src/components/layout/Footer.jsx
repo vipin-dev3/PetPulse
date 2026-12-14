@@ -1,5 +1,5 @@
 import React from 'react';
-import { PawPrint, Heart, Shield, Activity, PhoneCall, Sparkles } from 'lucide-react';
+import { PawPrint, Heart, PhoneCall } from 'lucide-react';
 import { usePetContext } from '../../context/PetContext';
 
 export const Footer = () => {

@@ -14,11 +14,8 @@ import {
   Syringe,
   Pill,
   Heart,
-  ExternalLink,
   ChevronRight,
   Sparkles,
-  PhoneCall,
-  Scale
 } from 'lucide-react';
 import { toxicFoodDatabase } from '../../data/mockPetData';
 

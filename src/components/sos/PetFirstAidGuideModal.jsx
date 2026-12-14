@@ -1,7 +1,7 @@
 import React from 'react';
 import { Modal } from '../common/Modal';
 import { emergencyFirstAidGuide } from '../../data/mockPetData';
-import { AlertOctagon, HeartPulse, Flame, ShieldAlert, Check } from 'lucide-react';
+import { AlertOctagon, ShieldAlert } from 'lucide-react';
 
 export const PetFirstAidGuideModal = ({ isOpen, onClose }) => {
   return (

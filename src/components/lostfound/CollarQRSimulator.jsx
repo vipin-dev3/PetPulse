@@ -4,17 +4,10 @@ import {
   QrCode,
   PhoneCall,
   MessageSquare,
-  MapPin,
   AlertTriangle,
-  Heart,
   CheckCircle2,
-  Shield,
-  Smartphone,
   Navigation,
-  Share2,
-  Sparkles
 } from 'lucide-react';
-import { Badge } from '../common/Badge';
 
 export const CollarQRSimulator = () => {
   const { activePet, showToast } = usePetContext();

@@ -5,20 +5,16 @@ import {
   Calculator,
   AlertTriangle,
   Search,
-  ShieldCheck,
   Stethoscope,
   Info,
   CheckCircle2,
   AlertOctagon,
-  Flame,
-  Scale,
-  Sparkles,
   PhoneCall,
-  ExternalLink,
   ChevronRight,
   ShieldAlert
 } from 'lucide-react';
 import { toxicFoodDatabase, symptomTriageCategories } from '../../data/mockPetData';
+import { calculateDailyNutrition } from '../../utils/nutritionCalculator';
 
 export const NutritionAndTriage = () => {
   const { activePet, setActiveTab } = usePetContext();
@@ -34,41 +30,18 @@ export const NutritionAndTriage = () => {
   const [calcGoal, setCalcGoal] = useState('Maintain');
 
   // Calculate RER & MER
-  const { rer, mer, dailyKcal, morningKcal, eveningKcal, estimatedCups } = useMemo(() => {
-    const w = parseFloat(calcWeight) || 5;
-    // RER = 70 * (weight in kg ^ 0.75)
-    const baseRER = Math.round(70 * Math.pow(w, 0.75));
-
-    let multiplier = 1.6; // default adult neutered dog
-    if (activePet?.species === 'Cat') {
-      multiplier = calcNeutered ? 1.2 : 1.4;
-      if (calcGoal === 'Weight Loss') multiplier = 0.8;
-      if (calcGoal === 'Gain Weight') multiplier = 1.6;
-    } else {
-      // Dog
-      if (calcLifeStage === 'Puppy/Kitten') multiplier = 2.5;
-      else if (calcLifeStage === 'Senior') multiplier = calcNeutered ? 1.4 : 1.6;
-      else multiplier = calcNeutered ? 1.6 : 1.8;
-
-      if (calcActivity === 'High') multiplier += 0.4;
-      if (calcActivity === 'Low') multiplier -= 0.2;
-
-      if (calcGoal === 'Weight Loss') multiplier = Math.max(1.0, multiplier - 0.4);
-      if (calcGoal === 'Gain Weight') multiplier += 0.3;
-    }
-
-    const calculatedMER = Math.round(baseRER * multiplier);
-    const cups = (calculatedMER / 375).toFixed(1); // average 375 kcal per cup of adult dry kibble
-
-    return {
-      rer: baseRER,
-      mer: calculatedMER,
-      dailyKcal: calculatedMER,
-      morningKcal: Math.round(calculatedMER / 2),
-      eveningKcal: Math.round(calculatedMER / 2),
-      estimatedCups: cups,
-    };
-  }, [calcWeight, calcLifeStage, calcNeutered, calcActivity, calcGoal, activePet]);
+  const { rer, mer, dailyKcal, morningKcal, eveningKcal, estimatedCups } = useMemo(
+    () =>
+      calculateDailyNutrition({
+        weightKg: calcWeight,
+        species: activePet?.species,
+        lifeStage: calcLifeStage,
+        neutered: calcNeutered,
+        activityLevel: calcActivity,
+        goal: calcGoal,
+      }),
+    [calcWeight, calcLifeStage, calcNeutered, calcActivity, calcGoal, activePet]
+  );
 
   // --- 2. Toxic Food Database State ---
   const [foodSearch, setFoodSearch] = useState('');
@@ -379,7 +352,6 @@ export const NutritionAndTriage = () => {
               const isDeadly = item.safety === 'Deadly Toxic';
               const isHigh = item.safety === 'High Hazard';
               const isCaution = item.safety === 'Caution';
-              const isSafe = item.safety === 'Safe & Healthy';
 
               return (
                 <div

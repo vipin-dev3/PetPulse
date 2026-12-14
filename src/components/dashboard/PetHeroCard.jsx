@@ -2,9 +2,6 @@ import React from 'react';
 import { usePetContext } from '../../context/PetContext';
 import {
   ShieldCheck,
-  Scale,
-  Calendar,
-  Sparkles,
   QrCode,
   Heart,
   ChevronRight,
@@ -12,9 +9,7 @@ import {
   Edit3,
   CreditCard,
   Clock,
-  Activity
 } from 'lucide-react';
-import { Badge } from '../common/Badge';
 
 export const PetHeroCard = () => {
   const {

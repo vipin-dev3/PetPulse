@@ -4,14 +4,6 @@ import { Modal } from '../common/Modal';
 import {
   ShieldCheck,
   Printer,
-  QrCode,
-  Heart,
-  Phone,
-  User,
-  MapPin,
-  Calendar,
-  Sparkles,
-  Download
 } from 'lucide-react';
 
 export const PetIdCardModal = () => {

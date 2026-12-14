@@ -4,7 +4,6 @@ import { servicesCatalog, vetDirectory } from '../../data/mockPetData';
 import {
   Calendar,
   Clock,
-  UserCheck,
   CheckCircle2,
   ChevronRight,
   ChevronLeft,

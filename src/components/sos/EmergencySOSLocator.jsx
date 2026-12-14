@@ -7,14 +7,8 @@ import {
   Navigation,
   Clock,
   MapPin,
-  HeartPulse,
-  ShieldAlert,
   HelpCircle,
-  ExternalLink,
-  Flame,
-  CheckCircle2
 } from 'lucide-react';
-import { Badge } from '../common/Badge';
 import { PetFirstAidGuideModal } from './PetFirstAidGuideModal';
 
 export const EmergencySOSLocator = () => {

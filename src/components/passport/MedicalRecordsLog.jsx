@@ -9,9 +9,6 @@ import {
   Stethoscope,
   FlaskConical,
   Paperclip,
-  Calendar,
-  User,
-  HeartPulse
 } from 'lucide-react';
 import { Badge } from '../common/Badge';
 import { AddRecordModal } from './AddRecordModal';

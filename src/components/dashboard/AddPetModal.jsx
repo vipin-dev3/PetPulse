@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { usePetContext } from '../../context/PetContext';
 import { Modal } from '../common/Modal';
-import { PawPrint, Image as ImageIcon, Sparkles } from 'lucide-react';
 
 export const AddPetModal = ({ isOpen, onClose }) => {
   const { addPet } = usePetContext();

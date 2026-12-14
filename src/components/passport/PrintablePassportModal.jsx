@@ -1,7 +1,7 @@
 import React from 'react';
 import { usePetContext } from '../../context/PetContext';
 import { Modal } from '../common/Modal';
-import { Printer, Shield, Check, QrCode, AlertTriangle, FileCheck } from 'lucide-react';
+import { Printer, QrCode, AlertTriangle, FileCheck } from 'lucide-react';
 
 export const PrintablePassportModal = ({ isOpen, onClose }) => {
   const { activePet, vaccines, medicalRecords } = usePetContext();

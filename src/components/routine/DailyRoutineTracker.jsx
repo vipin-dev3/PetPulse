@@ -11,13 +11,7 @@ import {
   Circle,
   Plus,
   Flame,
-  AlertTriangle,
   Sun,
-  ShieldCheck,
-  Sparkles,
-  Calendar,
-  Smile,
-  Bath
 } from 'lucide-react';
 import { Modal } from '../common/Modal';
 
@@ -65,15 +59,6 @@ export const DailyRoutineTracker = () => {
       potty: 'Both (Pee & Poop)',
       notes: '',
     });
-  };
-
-  const getGroomingIcon = (iconName) => {
-    switch (iconName) {
-      case 'Scissors': return <Scissors className="w-4 h-4 text-terracotta-500" />;
-      case 'Smile': return <Smile className="w-4 h-4 text-honey-600" />;
-      case 'Bath': return <Bath className="w-4 h-4 text-sky-600" />;
-      default: return <Sparkles className="w-4 h-4 text-forest-600" />;
-    }
   };
 
   return (

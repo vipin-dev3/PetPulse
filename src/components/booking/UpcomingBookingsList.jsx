@@ -3,19 +3,14 @@ import { usePetContext } from '../../context/PetContext';
 import {
   Calendar,
   Clock,
-  UserCheck,
-  Building,
   MapPin,
-  XCircle,
   Plus,
-  CheckCircle2,
-  AlertCircle
 } from 'lucide-react';
 import { Badge } from '../common/Badge';
 import { formatINR } from '../../utils/formatCurrency';
 
 export const UpcomingBookingsList = ({ onBookNew }) => {
-  const { appointments, cancelAppointment, pets } = usePetContext();
+  const { appointments, cancelAppointment } = usePetContext();
   const [filterStatus, setFilterStatus] = useState('All');
 
   const filtered = appointments.filter((a) => {
@@ -71,8 +66,6 @@ export const UpcomingBookingsList = ({ onBookNew }) => {
           </div>
         ) : (
           filtered.map((appt) => {
-            const petObj = pets.find((p) => p.id === appt.petId);
-
             return (
               <div
                 key={appt.id}

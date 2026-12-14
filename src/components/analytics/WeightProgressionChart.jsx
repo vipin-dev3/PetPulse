@@ -11,7 +11,7 @@ import {
   ReferenceArea,
   Legend
 } from 'recharts';
-import { Scale, Plus, CheckCircle, TrendingUp } from 'lucide-react';
+import { Scale, Plus, CheckCircle } from 'lucide-react';
 import { AddWeightModal } from './AddWeightModal';
 
 export const WeightProgressionChart = () => {

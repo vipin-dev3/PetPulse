@@ -8,9 +8,7 @@ import {
   Footprints,
   Droplets,
   ArrowRight,
-  Flame,
   Clock,
-  Sparkles
 } from 'lucide-react';
 
 export const DailyCarePreview = () => {

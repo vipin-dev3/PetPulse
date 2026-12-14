@@ -10,7 +10,7 @@ import {
   Legend,
   ResponsiveContainer
 } from 'recharts';
-import { IndianRupee, Plus, PieChart, ShoppingBag, Stethoscope, Scissors, Sparkles } from 'lucide-react';
+import { IndianRupee, Plus, ShoppingBag, Stethoscope, Scissors, Sparkles } from 'lucide-react';
 import { formatINR } from '../../utils/formatCurrency';
 import { AddExpenseModal } from './AddExpenseModal';
 

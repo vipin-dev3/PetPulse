@@ -24,7 +24,7 @@ import { EmergencySOSLocator } from './components/sos/EmergencySOSLocator';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const MainAppContent = () => {
-  const { activeTab, activePet } = usePetContext();
+  const { activeTab } = usePetContext();
 
   const tabVariants = {
     initial: { opacity: 0, y: 8 },

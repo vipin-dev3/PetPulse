@@ -5,12 +5,8 @@ import {
   Syringe,
   CalendarCheck,
   Scale,
-  AlertTriangle,
   ArrowRight,
-  CheckCircle,
   Clock,
-  MapPin,
-  Flame,
   Apple
 } from 'lucide-react';
 
